@@ -40,23 +40,24 @@ R2=39 KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1126" height="899" alt="WhatsApp Image 2026-12-15 at 23 35 08" src="https://github.com/user-attachments/assets/aa626659-0f47-46a8-899a-8c2e9c510a41" />
+<img width="1080" height="784" alt="WhatsApp Image 2026-12-29 at 14 23 20" src="https://github.com/user-attachments/assets/6571a774-b5f6-4c85-8151-f9211c86a528" />
 
 
   **MODEL GRAPH:**
-<img width="974" height="899" alt="WhatsApp Image 2026-12-15 at 23 35 19" src="https://github.com/user-attachments/assets/6726bc0d-3592-4891-919a-77421b96c4aa" />
-
+ <img width="1080" height="1092" alt="WhatsApp Image 2026-12-29 at 14 23 37" src="https://github.com/user-attachments/assets/df9fbe14-fbc7-4baa-be17-e186733a910a" />
 
   **TABULATION:**
- 
-<img width="1089" height="899" alt="WhatsApp Image 2026-12-15 at 23 34 55" src="https://github.com/user-attachments/assets/ca8b4b37-0355-40ca-a640-0e055c121401" />
+ <img width="1080" height="612" alt="WhatsApp Image 2026-12-29 at 14 23 49" src="https://github.com/user-attachments/assets/9beca471-52b0-499b-bde5-a20e3e4c1d15" />
+
+
 
 **GRAPH:**
-<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 23 34 28" src="https://github.com/user-attachments/assets/7639b19d-54ad-4d9d-a7f2-bec200a256e6" />
 
+<img width="894" height="1280" alt="WhatsApp Image 2026-12-29 at 14 24 18" src="https://github.com/user-attachments/assets/a30a9238-55ba-4c67-b73a-66d977380f9b" />
 
 
 **RESULT:**
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
  
+<img width="1280" height="1015" alt="WhatsApp Image 2026-12-29 at 14 24 50" src="https://github.com/user-attachments/assets/3d692f2a-80ad-4a71-804e-e841cd582ab8" />
 
